@@ -136,6 +136,10 @@ The site renders a few table cells as images, which the JSON crawl cannot carry.
 |---|---|---|
 | 1.0.0 | 2026-10-14 | First release. Covers the June 2026 design principles, iPhone Duo, the September 2026 Layout and Branding rewrites, and the October 2026 Widgets and Live Activities updates. |
 
+## Contributing
+
+Found a wrong number, or did Apple ship an update? Open an issue or pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 The skill files written for this repository (`SKILL.md`, the digests under `references/*.md`, `scripts/`, this README) are MIT licensed. The rendered HIG pages under `references/hig/` are Apple's text, reproduced for reference; see [NOTICE.md](NOTICE.md). This project is not affiliated with or endorsed by Apple Inc.

@@ -1,0 +1,22 @@
+name: Wrong or outdated rule
+description: The skill gave a rule or number that doesn't match Apple's current HIG.
+labels: [accuracy]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: HIG page URL
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: What the skill said
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What Apple's page says
+    validations:
+      required: true

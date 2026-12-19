@@ -1,0 +1,21 @@
+name: Skill didn't trigger or misbehaved
+description: Claude didn't load the skill, or loaded the wrong reference.
+labels: [behavior]
+body:
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt you used
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client
+      options: [Claude Code, claude.ai, Claude API, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened
